@@ -10,8 +10,12 @@ load_dotenv()
 class Config:
     """Configuration settings for the RAG system"""
     # Anthropic API settings
-    ANTHROPIC_API_KEY: str = os.getenv("ANTHROPIC_API_KEY", "")
-    ANTHROPIC_MODEL: str = "claude-sonnet-4-20250514"
+    #ANTHROPIC_API_KEY: str = os.getenv("ANTHROPIC_API_KEY", "")
+    #ANTHROPIC_MODEL: str = "claude-sonnet-4-20250514"
+    
+    #ollama
+    OLLAMA_BASE_URL: str = "http://localhost:11434/v1"
+    OLLAMA_MODEL: str = "llama3.2"
     
     # Embedding model settings
     EMBEDDING_MODEL: str = "all-MiniLM-L6-v2"
